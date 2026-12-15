@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>สระ อัว · Study Thai Better</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../vowels.css?v=d76774db71c4">
+    <style>
+        .vowel-dash { position: relative; display: inline-block; width: .65em; text-align: center; }
+        .vowel-dash > svg { position: absolute; left: 50%; width: .55em; height: .374em; transform: translateX(-50%); fill: currentColor; }
+        .vowel-dash > .above { top: calc(50% - .52em); }
+        .vowel-dash > .below { top: calc(50% + .23em); }
+    </style>
+    <script src="../vowel-strokes.js?v=a9570e45ed8f" defer></script>
+    <script src="../stroke-animator.js?v=08bfae6192d0" defer></script>
+    <script src="../vowel-audio.js?v=543c64136c9a" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="../characters.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a href="../characters.html">Consonants</a>
+                <a class="current" href="../vowels.html">Vowels</a>
+                <a href="../consonant-classes.html">Classes</a>
+                <a href="../tones.html">Tones</a>
+                <a href="../words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="letter-page vowel-lesson">
+        <section class="vowel-practice" aria-labelledby="writing-title" data-writing="uaa" data-show-pen-lift>
+            <h2 class="writing-title" id="writing-title">How to write <span lang="th">อัว</span></h2>
+            <div class="writing-card">
+                <div class="practice-square">
+                    <canvas id="practice-canvas" width="112" height="112" role="img" aria-label="Animated writing order for อัว">กัว</canvas>
+                </div>
+                <div class="controls">
+                    <button type="button" class="replay" id="replay"><span aria-hidden="true">↻</span> Replay stroke</button>
+                    <p>The dash marks the consonant position.</p>
+                </div>
+            </div>
+            <div class="stroke-guide">
+                <canvas id="guide-canvas" width="112" height="112" aria-hidden="true"></canvas>
+                <div>
+                    <h2>Writing order</h2>
+                    <ol><li>Draw ั above the consonant, starting at the small loop.</li><li>Write ว after the consonant as part of the vowel.</li></ol>
+                </div>
+            </div>
+        </section>
+        <article aria-labelledby="vowel-title">
+            <p class="lesson-label"><span lang="th">สระ</span> · Long compound vowel</p>
+            <h1 id="vowel-title" lang="th">อัว</h1>
+            <div class="pronunciation">
+                <button class="speaker" type="button" id="play-audio" aria-label="Play pronunciation of อัว" disabled><span class="speaker-symbol" aria-hidden="true"></span></button>
+                <span class="sound">/uːa/</span>
+                <span class="audio-status" id="audio-status" role="status">Audio coming later</span>
+                <audio id="pronunciation-audio" preload="none"></audio>
+            </div>
+            <div class="sound-values"><span>RTGS <strong>ua</strong></span></div>
+            <section class="lesson-section" aria-labelledby="placement-title">
+                <h2 id="placement-title">Spelling and placement</h2>
+                <p class="spelling"><strong lang="th" role="img" aria-label="-ัว"><span class="vowel-dash">-<svg class="above" viewBox="-38.92 -96 50 34" aria-hidden="true"><path d="M7.29 -88.22Q7.2 -81.3 4.13 -76.08Q1.05 -70.85 -4.36 -68.02Q-9.8 -65.18 -16.71 -65.18Q-22.17 -65.18 -26.34 -66.8Q-30.54 -68.44 -32.84 -71.37Q-35.13 -74.3 -35.13 -77.95Q-35.13 -81.98 -32.44 -84.56Q-29.77 -87.16 -25.64 -87.16Q-21.52 -87.16 -18.82 -84.56Q-16.13 -81.98 -16.13 -77.86Q-16.13 -75.66 -16.95 -73.78Q-17.77 -71.91 -19.2 -70.66Q-18.33 -70.57 -16.71 -70.57Q-8.93 -70.57 -4.36 -75.49Q0.19 -80.44 0.28 -88.22L7.29 -88.22ZM-30.14 -78.05Q-30.14 -76.13 -28.85 -74.88Q-27.56 -73.64 -25.64 -73.64Q-23.72 -73.64 -22.45 -74.88Q-21.21 -76.13 -21.21 -78.05Q-21.21 -79.88 -22.45 -81.12Q-23.72 -82.36 -25.64 -82.36Q-27.56 -82.36 -28.85 -81.12Q-30.14 -79.88 -30.14 -78.05Z"/></svg></span>ว</strong><span>With <span lang="th">ก</span></span> <strong lang="th">กัว</strong></p>
+                <p class="intro">Write <span lang="th" role="img" aria-label="-ั"><span class="vowel-dash">-<svg class="above" viewBox="-38.92 -96 50 34" aria-hidden="true"><path d="M7.29 -88.22Q7.2 -81.3 4.13 -76.08Q1.05 -70.85 -4.36 -68.02Q-9.8 -65.18 -16.71 -65.18Q-22.17 -65.18 -26.34 -66.8Q-30.54 -68.44 -32.84 -71.37Q-35.13 -74.3 -35.13 -77.95Q-35.13 -81.98 -32.44 -84.56Q-29.77 -87.16 -25.64 -87.16Q-21.52 -87.16 -18.82 -84.56Q-16.13 -81.98 -16.13 -77.86Q-16.13 -75.66 -16.95 -73.78Q-17.77 -71.91 -19.2 -70.66Q-18.33 -70.57 -16.71 -70.57Q-8.93 -70.57 -4.36 -75.49Q0.19 -80.44 0.28 -88.22L7.29 -88.22ZM-30.14 -78.05Q-30.14 -76.13 -28.85 -74.88Q-27.56 -73.64 -25.64 -73.64Q-23.72 -73.64 -22.45 -74.88Q-21.21 -76.13 -21.21 -78.05Q-21.21 -79.88 -22.45 -81.12Q-23.72 -82.36 -25.64 -82.36Q-27.56 -82.36 -28.85 -81.12Q-30.14 -79.88 -30.14 -78.05Z"/></svg></span></span> above the initial consonant and ว after it in open syllables. With a final consonant, the mark <span lang="th" role="img" aria-label="-ั"><span class="vowel-dash">-<svg class="above" viewBox="-38.92 -96 50 34" aria-hidden="true"><path d="M7.29 -88.22Q7.2 -81.3 4.13 -76.08Q1.05 -70.85 -4.36 -68.02Q-9.8 -65.18 -16.71 -65.18Q-22.17 -65.18 -26.34 -66.8Q-30.54 -68.44 -32.84 -71.37Q-35.13 -74.3 -35.13 -77.95Q-35.13 -81.98 -32.44 -84.56Q-29.77 -87.16 -25.64 -87.16Q-21.52 -87.16 -18.82 -84.56Q-16.13 -81.98 -16.13 -77.86Q-16.13 -75.66 -16.95 -73.78Q-17.77 -71.91 -19.2 -70.66Q-18.33 -70.57 -16.71 -70.57Q-8.93 -70.57 -4.36 -75.49Q0.19 -80.44 0.28 -88.22L7.29 -88.22ZM-30.14 -78.05Q-30.14 -76.13 -28.85 -74.88Q-27.56 -73.64 -25.64 -73.64Q-23.72 -73.64 -22.45 -74.88Q-21.21 -76.13 -21.21 -78.05Q-21.21 -79.88 -22.45 -81.12Q-23.72 -82.36 -25.64 -82.36Q-27.56 -82.36 -28.85 -81.12Q-30.14 -79.88 -30.14 -78.05Z"/></svg></span></span> is omitted, as in สวน.</p>
+            </section>
+            <section class="lesson-section" aria-labelledby="examples-title">
+                <h2 id="examples-title">Example words</h2>
+                <ul class="examples">
+                    <li><span class="example-thai" lang="th">วัว</span><span class="example-roman">wua</span><span class="example-english">cow</span></li>
+                    <li><span class="example-thai" lang="th">กลัว</span><span class="example-roman">klua</span><span class="example-english">afraid</span></li>
+                    <li><span class="example-thai" lang="th">สวน</span><span class="example-roman">suan</span><span class="example-english">garden</span></li>
+                </ul>
+            </section>
+            <nav class="letter-nav" aria-label="Adjacent vowels">
+                <a href="sara-ua.html">Previous <span lang="th">อัวะ</span></a>
+                <a href="../vowels.html">All vowels</a>
+                <a href="sara-am.html">Next <span lang="th">อำ</span></a>
+            </nav>
+            <p class="sources"><a href="https://dltv.ac.th/utils/files/download/151298#page=1">DLTV vowel patterns</a></p>
+        </article>
+    </main>
+</body>
+</html>

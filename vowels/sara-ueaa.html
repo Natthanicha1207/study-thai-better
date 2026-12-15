@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>สระ เอือ · Study Thai Better</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../vowels.css?v=d76774db71c4">
+    <style>
+        .vowel-dash { position: relative; display: inline-block; width: .65em; text-align: center; }
+        .vowel-dash > svg { position: absolute; left: 50%; width: .55em; height: .374em; transform: translateX(-50%); fill: currentColor; }
+        .vowel-dash > .above { top: calc(50% - .52em); }
+        .vowel-dash > .below { top: calc(50% + .23em); }
+    </style>
+    <script src="../vowel-strokes.js?v=a9570e45ed8f" defer></script>
+    <script src="../stroke-animator.js?v=08bfae6192d0" defer></script>
+    <script src="../vowel-audio.js?v=543c64136c9a" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="../characters.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a href="../characters.html">Consonants</a>
+                <a class="current" href="../vowels.html">Vowels</a>
+                <a href="../consonant-classes.html">Classes</a>
+                <a href="../tones.html">Tones</a>
+                <a href="../words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="letter-page vowel-lesson">
+        <section class="vowel-practice" aria-labelledby="writing-title" data-writing="ueaa" data-show-pen-lift>
+            <h2 class="writing-title" id="writing-title">How to write <span lang="th">เอือ</span></h2>
+            <div class="writing-card">
+                <div class="practice-square">
+                    <canvas id="practice-canvas" width="112" height="112" role="img" aria-label="Animated writing order for เอือ">เกือ</canvas>
+                </div>
+                <div class="controls">
+                    <button type="button" class="replay" id="replay"><span aria-hidden="true">↻</span> Replay stroke</button>
+                    <p>The dash marks the consonant position.</p>
+                </div>
+            </div>
+            <div class="stroke-guide">
+                <canvas id="guide-canvas" width="112" height="112" aria-hidden="true"></canvas>
+                <div>
+                    <h2>Writing order</h2>
+                    <ol><li>Begin at the loop of เ and go up the stem.</li><li>Draw the base right to left, then curve over the top back to the lower right corner.</li><li>Lift the pen and draw the right upright down to the base.</li><li>Lift the pen and add the shorter left upright from top to bottom.</li><li>Write อ after the consonant as part of the vowel.</li></ol>
+                </div>
+            </div>
+        </section>
+        <article aria-labelledby="vowel-title">
+            <p class="lesson-label"><span lang="th">สระ</span> · Long compound vowel</p>
+            <h1 id="vowel-title" lang="th">เอือ</h1>
+            <div class="pronunciation">
+                <button class="speaker" type="button" id="play-audio" aria-label="Play pronunciation of เอือ" disabled><span class="speaker-symbol" aria-hidden="true"></span></button>
+                <span class="sound">/ɯːa/</span>
+                <span class="audio-status" id="audio-status" role="status">Audio coming later</span>
+                <audio id="pronunciation-audio" preload="none"></audio>
+            </div>
+            <div class="sound-values"><span>RTGS <strong>uea</strong></span></div>
+            <section class="lesson-section" aria-labelledby="placement-title">
+                <h2 id="placement-title">Spelling and placement</h2>
+                <p class="spelling"><strong lang="th" role="img" aria-label="เ-ือ">เ<span class="vowel-dash">-<svg class="above" viewBox="-53.31 -96 50 34" aria-hidden="true"><path d="M-7.2 -68.44Q-6.82 -66.82 -6.42 -63.56Q-13.43 -66.33 -22.5 -67.8Q-31.59 -69.3 -40.13 -69.3Q-46.08 -69.3 -50.2 -68.65Q-49.73 -76.62 -44.16 -81.3Q-38.6 -86.02 -29.58 -86.02Q-26.98 -86.02 -25.05 -85.64L-25.05 -91.38L-19.2 -91.38L-19.2 -84Q-15.84 -82.45 -13.15 -79.78L-13.15 -91.38L-7.2 -91.38L-7.2 -68.44ZM-36.68 -74.02Q-30.63 -74.02 -24.47 -73.05Q-18.33 -72.09 -13.73 -70.36Q-15.94 -75.56 -20.06 -78.14Q-24.19 -80.74 -29.58 -80.74Q-34.36 -80.74 -37.8 -78.82Q-41.27 -76.9 -42.42 -73.83Q-40.62 -74.02 -36.68 -74.02Z"/></svg></span>อ</strong><span>With <span lang="th">ก</span></span> <strong lang="th">เกือ</strong></p>
+                <p class="intro">Write เ before, <span lang="th" role="img" aria-label="-ื"><span class="vowel-dash">-<svg class="above" viewBox="-53.31 -96 50 34" aria-hidden="true"><path d="M-7.2 -68.44Q-6.82 -66.82 -6.42 -63.56Q-13.43 -66.33 -22.5 -67.8Q-31.59 -69.3 -40.13 -69.3Q-46.08 -69.3 -50.2 -68.65Q-49.73 -76.62 -44.16 -81.3Q-38.6 -86.02 -29.58 -86.02Q-26.98 -86.02 -25.05 -85.64L-25.05 -91.38L-19.2 -91.38L-19.2 -84Q-15.84 -82.45 -13.15 -79.78L-13.15 -91.38L-7.2 -91.38L-7.2 -68.44ZM-36.68 -74.02Q-30.63 -74.02 -24.47 -73.05Q-18.33 -72.09 -13.73 -70.36Q-15.94 -75.56 -20.06 -78.14Q-24.19 -80.74 -29.58 -80.74Q-34.36 -80.74 -37.8 -78.82Q-41.27 -76.9 -42.42 -73.83Q-40.62 -74.02 -36.68 -74.02Z"/></svg></span></span> above, and อ after the initial consonant.</p>
+            </section>
+            <section class="lesson-section" aria-labelledby="examples-title">
+                <h2 id="examples-title">Example words</h2>
+                <ul class="examples">
+                    <li><span class="example-thai" lang="th">เรือ</span><span class="example-roman">ruea</span><span class="example-english">boat</span></li>
+                    <li><span class="example-thai" lang="th">เสื้อ</span><span class="example-roman">suea</span><span class="example-english">shirt</span></li>
+                    <li><span class="example-thai" lang="th">เพื่อน</span><span class="example-roman">phuean</span><span class="example-english">friend</span></li>
+                </ul>
+            </section>
+            <nav class="letter-nav" aria-label="Adjacent vowels">
+                <a href="sara-uea.html">Previous <span lang="th">เอือะ</span></a>
+                <a href="../vowels.html">All vowels</a>
+                <a href="sara-ua.html">Next <span lang="th">อัวะ</span></a>
+            </nav>
+            <p class="sources"><a href="https://www.youtube.com/watch?v=3-tnTjBhcY8">Khon Kaen University handwriting demonstration</a></p>
+        </article>
+    </main>
+</body>
+</html>

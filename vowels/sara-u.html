@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>สระ อุ · Study Thai Better</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../vowels.css?v=d76774db71c4">
+    <style>
+        .vowel-dash { position: relative; display: inline-block; width: .65em; text-align: center; }
+        .vowel-dash > svg { position: absolute; left: 50%; width: .55em; height: .374em; transform: translateX(-50%); fill: currentColor; }
+        .vowel-dash > .above { top: calc(50% - .52em); }
+        .vowel-dash > .below { top: calc(50% + .23em); }
+    </style>
+    <script src="../vowel-strokes.js?v=a9570e45ed8f" defer></script>
+    <script src="../stroke-animator.js?v=08bfae6192d0" defer></script>
+    <script src="../vowel-audio.js?v=543c64136c9a" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="../characters.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a href="../characters.html">Consonants</a>
+                <a class="current" href="../vowels.html">Vowels</a>
+                <a href="../consonant-classes.html">Classes</a>
+                <a href="../tones.html">Tones</a>
+                <a href="../words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="letter-page vowel-lesson">
+        <section class="vowel-practice" aria-labelledby="writing-title" data-writing="u">
+            <h2 class="writing-title" id="writing-title">How to write <span lang="th">อุ</span></h2>
+            <div class="writing-card">
+                <div class="practice-square">
+                    <canvas id="practice-canvas" width="112" height="112" role="img" aria-label="Animated writing order for อุ">กุ</canvas>
+                </div>
+                <div class="controls">
+                    <button type="button" class="replay" id="replay"><span aria-hidden="true">↻</span> Replay stroke</button>
+                    <p>The dash marks the consonant position.</p>
+                </div>
+            </div>
+            <div class="stroke-guide">
+                <canvas id="guide-canvas" width="112" height="112" aria-hidden="true"></canvas>
+                <div>
+                    <h2>Writing order</h2>
+                    <ol><li>Draw the loop below the consonant, then take the line down.</li></ol>
+                </div>
+            </div>
+        </section>
+        <article aria-labelledby="vowel-title">
+            <p class="lesson-label"><span lang="th">สระ</span> · Short simple vowel</p>
+            <h1 id="vowel-title" lang="th">อุ</h1>
+            <div class="pronunciation">
+                <button class="speaker" type="button" id="play-audio" aria-label="Play pronunciation of อุ" disabled><span class="speaker-symbol" aria-hidden="true"></span></button>
+                <span class="sound">/u/</span>
+                <span class="audio-status" id="audio-status" role="status">Audio coming later</span>
+                <audio id="pronunciation-audio" preload="none"></audio>
+            </div>
+            <div class="sound-values"><span>RTGS <strong>u</strong></span></div>
+            <section class="lesson-section" aria-labelledby="placement-title">
+                <h2 id="placement-title">Spelling and placement</h2>
+                <p class="spelling"><strong lang="th" role="img" aria-label="-ุ"><span class="vowel-dash">-<svg class="below" viewBox="-41.17 3 50 34" aria-hidden="true"><path d="M-14.6 21.12Q-15.75 21.52 -17.37 21.52Q-20.84 21.52 -23.04 19.29Q-25.24 17.09 -25.24 13.64Q-25.24 10.17 -22.69 7.97Q-20.16 5.77 -16.41 5.77Q-12.19 5.77 -9.63 8.02Q-7.1 10.27 -7.1 13.64L-7.1 31.69L-14.6 31.69L-14.6 21.12ZM-17.27 17.09Q-15.75 17.09 -14.79 16.13Q-13.83 15.16 -13.83 13.64Q-13.83 12.09 -14.79 11.13Q-15.75 10.17 -17.27 10.17Q-18.82 10.17 -19.78 11.13Q-20.74 12.09 -20.74 13.64Q-20.74 15.16 -19.78 16.13Q-18.82 17.09 -17.27 17.09Z"/></svg></span></strong><span>With <span lang="th">ก</span></span> <strong lang="th">กุ</strong></p>
+                <p class="intro">Write <span lang="th" role="img" aria-label="-ุ"><span class="vowel-dash">-<svg class="below" viewBox="-41.17 3 50 34" aria-hidden="true"><path d="M-14.6 21.12Q-15.75 21.52 -17.37 21.52Q-20.84 21.52 -23.04 19.29Q-25.24 17.09 -25.24 13.64Q-25.24 10.17 -22.69 7.97Q-20.16 5.77 -16.41 5.77Q-12.19 5.77 -9.63 8.02Q-7.1 10.27 -7.1 13.64L-7.1 31.69L-14.6 31.69L-14.6 21.12ZM-17.27 17.09Q-15.75 17.09 -14.79 16.13Q-13.83 15.16 -13.83 13.64Q-13.83 12.09 -14.79 11.13Q-15.75 10.17 -17.27 10.17Q-18.82 10.17 -19.78 11.13Q-20.74 12.09 -20.74 13.64Q-20.74 15.16 -19.78 16.13Q-18.82 17.09 -17.27 17.09Z"/></svg></span></span> below the initial consonant.</p>
+            </section>
+            <section class="lesson-section" aria-labelledby="examples-title">
+                <h2 id="examples-title">Example words</h2>
+                <ul class="examples">
+                    <li><span class="example-thai" lang="th">ลุง</span><span class="example-roman">lung</span><span class="example-english">uncle</span></li>
+                    <li><span class="example-thai" lang="th">ถุง</span><span class="example-roman">thung</span><span class="example-english">bag</span></li>
+                    <li><span class="example-thai" lang="th">จุด</span><span class="example-roman">chut</span><span class="example-english">dot</span></li>
+                </ul>
+            </section>
+            <nav class="letter-nav" aria-label="Adjacent vowels">
+                <a href="sara-uee.html">Previous <span lang="th">อือ</span></a>
+                <a href="../vowels.html">All vowels</a>
+                <a href="sara-uu.html">Next <span lang="th">อู</span></a>
+            </nav>
+            <p class="sources"><a href="https://dltv.ac.th/utils/files/download/178058#page=31">DLTV handwriting worksheet</a></p>
+        </article>
+    </main>
+</body>
+</html>

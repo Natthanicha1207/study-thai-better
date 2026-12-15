@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>สระ ไอ · Study Thai Better</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../vowels.css?v=d76774db71c4">
+    <script src="../vowel-strokes.js?v=a9570e45ed8f" defer></script>
+    <script src="../stroke-animator.js?v=08bfae6192d0" defer></script>
+    <script src="../vowel-audio.js?v=543c64136c9a" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="../characters.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a href="../characters.html">Consonants</a>
+                <a class="current" href="../vowels.html">Vowels</a>
+                <a href="../consonant-classes.html">Classes</a>
+                <a href="../tones.html">Tones</a>
+                <a href="../words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="letter-page vowel-lesson">
+        <section class="vowel-practice" aria-labelledby="writing-title" data-writing="ai-malai">
+            <h2 class="writing-title" id="writing-title">How to write <span lang="th">ไอ</span></h2>
+            <div class="writing-card">
+                <div class="practice-square">
+                    <canvas id="practice-canvas" width="112" height="112" role="img" aria-label="Animated writing order for ไอ">ไก</canvas>
+                </div>
+                <div class="controls">
+                    <button type="button" class="replay" id="replay"><span aria-hidden="true">↻</span> Replay stroke</button>
+                    <p>The dash marks the consonant position.</p>
+                </div>
+            </div>
+            <div class="stroke-guide">
+                <canvas id="guide-canvas" width="112" height="112" aria-hidden="true"></canvas>
+                <div>
+                    <h2>Writing order</h2>
+                    <ol><li>Draw the bottom loop, go up, then finish across the top zigzag of ไ.</li></ol>
+                </div>
+            </div>
+        </section>
+        <article aria-labelledby="vowel-title">
+            <p class="lesson-label"><span lang="th">สระ</span> · Special form</p>
+            <h1 id="vowel-title" lang="th">ไอ</h1>
+            <div class="pronunciation">
+                <button class="speaker" type="button" id="play-audio" aria-label="Play pronunciation of ไอ" disabled><span class="speaker-symbol" aria-hidden="true"></span></button>
+                <span class="sound">/aj/</span>
+                <span class="audio-status" id="audio-status" role="status">Audio coming later</span>
+                <audio id="pronunciation-audio" preload="none"></audio>
+            </div>
+            <div class="sound-values"><span>RTGS <strong>ai</strong></span></div>
+            <section class="lesson-section" aria-labelledby="placement-title">
+                <h2 id="placement-title">Spelling and placement</h2>
+                <p class="spelling"><strong lang="th">ไ-</strong><span>With <span lang="th">ก</span></span> <strong lang="th">ไก</strong></p>
+                <p class="intro">Write ไ before the initial consonant. This spelling is called ไม้มลาย.</p>
+            </section>
+            <section class="lesson-section" aria-labelledby="examples-title">
+                <h2 id="examples-title">Example words</h2>
+                <ul class="examples">
+                    <li><span class="example-thai" lang="th">ไป</span><span class="example-roman">pai</span><span class="example-english">go</span></li>
+                    <li><span class="example-thai" lang="th">ไก่</span><span class="example-roman">kai</span><span class="example-english">chicken</span></li>
+                    <li><span class="example-thai" lang="th">ไฟ</span><span class="example-roman">fai</span><span class="example-english">fire</span></li>
+                </ul>
+            </section>
+            <nav class="letter-nav" aria-label="Adjacent vowels">
+                <a href="sara-ai-muan.html">Previous <span lang="th">ใอ</span></a>
+                <a href="../vowels.html">All vowels</a>
+                <a href="sara-ao.html">Next <span lang="th">เอา</span></a>
+            </nav>
+            <p class="sources"><a href="https://dltv.ac.th/utils/files/download/178082#page=31">DLTV handwriting worksheet</a></p>
+        </article>
+    </main>
+</body>
+</html>
