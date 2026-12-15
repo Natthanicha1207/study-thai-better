@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thai tones · Study Thai Better</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="tones.js" defer></script>
+    <script src="tone-practice.js" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="characters.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a  href="characters.html">Consonants</a>
+                <a  href="consonant-classes.html">Classes</a>
+                <a class="current" href="tones.html">Tones</a>
+                <a  href="words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="single-page">
+        <p class="lesson-label" lang="th">วรรณยุกต์</p>
+        <h1 class="page-title">The five Thai tones</h1>
+        <p class="page-lead">Start with the initial consonant’s class, check the syllable ending, then look for a tone mark.</p>
+        <section class="page-section">
+            <h2>Five sounds, four written marks</h2>
+            <ul class="tone-list">
+                <li><span class="tone-letter" lang="th">กา</span><span class="tone-name">Mid · <span lang="th">สามัญ</span></span></li>
+                <li><span class="tone-letter" lang="th">ก่า</span><span class="tone-name">Low · <span lang="th">เอก</span></span></li>
+                <li><span class="tone-letter" lang="th">ก้า</span><span class="tone-name">Falling · <span lang="th">โท</span></span></li>
+                <li><span class="tone-letter" lang="th">ก๊า</span><span class="tone-name">High · <span lang="th">ตรี</span></span></li>
+                <li><span class="tone-letter" lang="th">ก๋า</span><span class="tone-name">Rising · <span lang="th">จัตวา</span></span></li>
+            </ul>
+            <p class="lesson-note">This spelling exercise works for ก, a middle-class letter. The same mark can give a different tone with a different class.</p>
+        </section>
+        <section class="page-section">
+            <h2>Live and dead syllables</h2>
+            <p><strong>Live</strong> syllables (<span lang="th">คำเป็น</span>) end in a long open vowel or the sounds <strong>m, n, ng, y, w</strong>. The glides in <span lang="th">ไอ ใอ เอา</span> and the final m in <span lang="th">อำ</span> count as live endings.</p>
+            <p><strong>Dead</strong> syllables (<span lang="th">คำตาย</span>) end in <strong>p, t, k</strong>, or have a short open vowel. For unmarked low-class dead syllables, vowel length matters.</p>
+            <div class="tone-table-wrap">
+                <table class="tone-table" id="tone-table">
+                    <thead><tr><th scope="col">Class</th><th scope="col">Live, no mark</th><th scope="col">Dead, short vowel</th><th scope="col">Dead, long vowel</th><th scope="col"><span lang="th">◌่</span> Mai ek</th><th scope="col"><span lang="th">◌้</span> Mai tho</th><th scope="col"><span lang="th">◌๊</span> Mai tri</th><th scope="col"><span lang="th">◌๋</span> Mai chattawa</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <p class="lesson-note">Dead-syllable columns show unmarked forms. A dash means a tone mark is not normally used with that class.</p>
+        </section>
+        <section class="page-section">
+            <h2>Try the tone rules</h2>
+            <form id="tone-practice">
+                <div class="tone-controls">
+                    <label>Initial consonant class<select name="consonant"><option value="mid">Middle</option><option value="high">High</option><option value="low">Low</option></select></label>
+                    <label>Syllable<select name="ending"><option value="live">Live</option><option value="short">Dead, short vowel</option><option value="long">Dead, long vowel</option></select></label>
+                    <label>Written mark<select name="mark"><option value="0">No mark</option><option value="1">Mai ek ◌่</option><option value="2">Mai tho ◌้</option><option value="3">Mai tri ◌๊</option><option value="4">Mai chattawa ◌๋</option></select></label>
+                </div>
+                <output class="tone-result" aria-live="polite"></output>
+            </form>
+            <details><summary>Why are <span lang="th">ขา</span> and <span lang="th">คา</span> different?</summary><p>Both are unmarked live syllables, but ข is high class so ขา rises. ค is low class so คา has a mid tone.</p></details>
+            <details><summary>Why are <span lang="th">รัก</span> and <span lang="th">ลูก</span> different?</summary><p>Both begin with a low-class consonant and end in k. รัก has a short vowel and a high tone. ลูก has a long vowel and a falling tone.</p></details>
+        </section>
+        <p class="sources">References · <a href="https://tutor-vip.com/thai-letters-and-tones/">Tutor VIP lesson</a> · <a href="https://dltv.ac.th/utils/files/download/151301">DLTV handout</a></p>
+    </main>
+</body>
+</html>

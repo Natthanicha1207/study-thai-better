@@ -1,0 +1,52 @@
+.vowel-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+}
+.vowel-grid a {
+    min-height: 108px;
+    padding: 9px 6px;
+}
+.vowel-grid .thai-letter {
+    font-weight: 600;
+    line-height: 1.7;
+}
+.vowel-grid .letter-name {
+    font-family: ui-monospace, monospace;
+}
+.spaced-vowel {
+    display: inline-flex;
+    gap: .3em;
+}
+.vowel-practice {
+    max-width: 100%;
+}
+.vowel-lesson .writing-title {
+    line-height: 1.6;
+}
+.vowel-lesson .controls p {
+    display: flex;
+    gap: 7px;
+    align-items: center;
+}
+.vowel-lesson .spelling {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin: 10px 0 4px;
+}
+.vowel-lesson .spelling strong {
+    font-size: 1.4rem;
+    line-height: 1.6;
+}
+.vowel-lesson .intro {
+    margin-top: 9px;
+}
+.vowel-lesson .examples li {
+    grid-template-columns: minmax(3.75rem, max-content) minmax(3.4rem, max-content) minmax(0, 1fr);
+}
+.vowel-lesson .stroke-guide ol {
+    margin-top: 5px;
+}
+.vowel-lesson .sources {
+    margin-top: 15px;
+}

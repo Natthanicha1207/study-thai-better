@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Feedback · Study Thai Better</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home/feedback.css">
+    <script src="home/feedback.js" defer></script>
+</head>
+<body>
+    <header class="masthead">
+        <div class="bar">
+            <a class="brand" href="index.html">Study Thai Better</a>
+            <nav aria-label="Thai lessons">
+                <a href="characters.html">Consonants</a>
+                <a href="vowels.html">Vowels</a>
+                <a href="consonant-classes.html">Classes</a>
+                <a href="tones.html">Tones</a>
+                <a href="words.html">Words</a>
+            </nav>
+        </div>
+    </header>
+    <main class="single-page feedback-page">
+        <h1 class="page-title">Feedback</h1>
+        <p class="page-lead">Have a suggestion or spotted a mistake? Tell us which page you were on and what you’d like us to improve.</p>
+        <form class="page-section feedback-form" method="post" aria-describedby="draft-note">
+            <p id="draft-note">Drafts are saved in this browser. Sending feedback will be available later.</p>
+            <div class="feedback-contact">
+                <label for="feedback-name">Name (optional)
+                    <input id="feedback-name" name="name" type="text" autocomplete="name" maxlength="100">
+                </label>
+                <label for="feedback-email">Email (optional)
+                    <input id="feedback-email" name="email" type="email" autocomplete="email" maxlength="254">
+                </label>
+            </div>
+            <label for="feedback-topic">Topic
+                <select id="feedback-topic" name="topic">
+                    <option value="suggestion">Suggestion</option>
+                    <option value="lesson">Mistake in a lesson</option>
+                    <option value="problem">Website problem</option>
+                    <option value="other">Other</option>
+                </select>
+            </label>
+            <label for="feedback-message">Message (required)
+                <textarea id="feedback-message" name="message" rows="6" required maxlength="4000"></textarea>
+            </label>
+            <div class="feedback-actions">
+                <button type="submit" disabled>Save draft</button>
+                <button type="reset" disabled>Clear draft</button>
+            </div>
+            <p class="feedback-status" role="status"></p>
+            <noscript><p>Enable JavaScript to save a draft in this browser.</p></noscript>
+        </form>
+    </main>
+</body>
+</html>
