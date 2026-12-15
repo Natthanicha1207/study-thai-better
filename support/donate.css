@@ -1,0 +1,70 @@
+.donate-widget {
+    --donate-ink: #19233a;
+    --donate-blue: #013b8b;
+    color: var(--donate-ink);
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+.donate-launch, .donate-open, .donate-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--donate-blue);
+    color: white;
+    font: 600 .9rem/1.3 system-ui, sans-serif;
+    text-decoration: none;
+    cursor: pointer;
+}
+.donate-launch {
+    position: fixed;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    z-index: 20;
+    box-shadow: 0 3px 12px #141c3726;
+}
+.donate-notice {
+    position: fixed;
+    right: max(12px, env(safe-area-inset-right));
+    bottom: calc(66px + env(safe-area-inset-bottom));
+    z-index: 21;
+    box-sizing: border-box;
+    width: min(350px, calc(100% - 24px));
+    padding: 16px;
+    border: 1px solid #dce1df;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 6px 24px #141c3726;
+}
+.donate-notice[hidden] { display: none; }
+.donate-notice p { margin: 0 34px 12px 0; }
+.donate-dismiss, .donate-dialog-close {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+    font: 1.5rem/1 system-ui, sans-serif;
+    cursor: pointer;
+}
+.donate-dismiss { position: absolute; top: 3px; right: 4px; }
+.donate-dismiss:hover, .donate-dialog-close:hover { background: #e5eee5; }
+.donate-dialog {
+    width: min(450px, calc(100% - 28px));
+    max-height: calc(100% - 28px);
+    padding: 20px;
+    border: 1px solid #dce1df;
+    border-radius: 14px;
+    background: #fff;
+    color: inherit;
+}
+.donate-dialog::backdrop { background: #141c3766; }
+.donate-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.donate-dialog-header h2 { margin: 0; font-size: 1.3rem; }
+.donate-dialog > p { margin: 8px 0 14px; }
+.donate-methods { display: grid; gap: 16px; justify-items: start; }
+.donate-qr h3, .donate-qr p { margin: 0 0 8px; }
+.donate-qr img { display: block; object-fit: contain; margin-bottom: 8px; }
