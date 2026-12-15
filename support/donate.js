@@ -71,12 +71,14 @@
 
         let visibleMs = 0;
         let shown = false;
-        try {
-            const state = JSON.parse(sessionStorage.getItem(sessionKey));
-            if (Number.isFinite(state?.visibleMs)) visibleMs = Math.max(0, state.visibleMs);
-            shown = state?.shown === true;
-        } catch {
-            // The current page can still track its own visit if storage is unavailable.
+        function readVisit() {
+            try {
+                const state = JSON.parse(sessionStorage.getItem(sessionKey));
+                if (Number.isFinite(state?.visibleMs)) visibleMs = Math.max(visibleMs, state.visibleMs);
+                shown = shown || state?.shown === true;
+            } catch {
+                // The current page can still track its own visit if storage is unavailable.
+            }
         }
 
         let visibleSince = null;
@@ -116,6 +118,7 @@
         }
 
         function resume() {
+            readVisit();
             if (shown || document.hidden || visibleSince !== null) return;
             visibleSince = performance.now();
             promptTimer = setTimeout(showNotice, Math.max(0, promptAfter - visibleMs));
@@ -134,7 +137,10 @@
         notice.querySelector(".donate-dismiss").addEventListener("click", hideNotice);
         dialog.addEventListener("close", () => launch.focus({ preventScroll: true }));
         document.addEventListener("visibilitychange", () => document.hidden ? pause() : resume());
-        window.addEventListener("pagehide", pause);
+        window.addEventListener("pagehide", () => {
+            pause();
+            hideNotice();
+        });
         window.addEventListener("pageshow", resume);
         resume();
     }
